@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *, *::after, *::before {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    .canvas_container {
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    canvas {
+        border: 1px solid black;
+    }
+
+    .input_container {
+        padding: 5px;
+    }
+</style>
+<body>
+    <div class="input_container">
+        <input type="checkbox" id="start_chase" autocomplete="off">
+        <label for="start_chase">Hunt</label>
+    </div>
+    <div class="canvas_container">
+        <canvas width="0" height="0"></canvas>
+    </div>
+</body>
+<script type="module" src="./src/main.js"></script>
+</html>
